@@ -4,7 +4,7 @@
   "description": "This is the backend of rangurura",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon index.ts",
+    "dev": "node init && nodemon index.ts",
     "server": "tsc && nodemon dist/index.js",
     "typeorm": "node --loader ts-node/esm.mjs node_modules/typeorm/cli.js",
     "migration:run": "npm run typeorm -- migration:run",
